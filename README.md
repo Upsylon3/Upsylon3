@@ -1,6 +1,9 @@
-Hey, I'm Upsylon, a french highschool programmer currently leanring Java and Html, nice to meet you!
+Hey, I'm Upsylon, a French high school programmer learning Java and HTML. Nice to meet you!
 
-<!---
-Upsylon3/Upsylon3 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Projects
+
+- **[Palimpsest](https://github.com/Upsylon3/palimpsest)**: generates a pre-modern world and centuries of its history from a seed, to explore from the whole map down to a single village. [Try it](https://upsylon3.github.io/palimpsest/)
+- **[HOME](https://github.com/Upsylon3/home)**: a self-hosted family cloud, with a web app, a server and an Android app. [Website](https://upsylon3.github.io/home/)
+- **[Assay](https://github.com/Upsylon3/assay)**: ranks used PCs by performance and value per euro. [Try it](https://upsylon3.github.io/assay/)
+- **[Ludion](https://github.com/Upsylon3/guichet-mediatheque)**: a front-desk app for a French library (in French). [Demo](https://upsylon3.github.io/guichet-mediatheque/)
+- **[Folio](https://github.com/Upsylon3/Folio)**: a card game built from Wikipedia. [Play](https://upsylon3.github.io/Folio/)
